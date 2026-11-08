@@ -2,6 +2,8 @@
 title: KOSHISTA//WARS サポート
 ---
 
+[English](en/)
+
 # ⚔️ KOSHISTA//WARS サポート
 
 お問い合わせはメールにてお受けしております。
